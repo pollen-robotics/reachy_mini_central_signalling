@@ -1,1 +1,1 @@
-{"id":"3a604d8e4a5215503577d7fb849e5e99.d41d8cd98f00b204e9800998ecf8427e","fullName":"test_auth_cache#test_access_log_redacts_query_tokens","name":"test_access_log_redacts_query_tokens","status":"passed","testResultsByEnv":{"default":"ee3e8743cebc4add3db5ce3fb302fb37"}}
+{"id":"3a604d8e4a5215503577d7fb849e5e99.d41d8cd98f00b204e9800998ecf8427e","fullName":"test_auth_cache#test_access_log_redacts_query_tokens","name":"test_access_log_redacts_query_tokens","status":"passed","testResultsByEnv":{"default":"cf16035e87afc1e0022da5d1255d1bc1"}}

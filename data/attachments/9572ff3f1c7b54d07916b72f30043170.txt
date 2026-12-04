@@ -1,0 +1,12 @@
+DEBUG    app:app.py:1515 Received from 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5: setPeerStatus
+INFO     app:app.py:1106 Producer registered: 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5 with meta: kind=reachy_mini keys=[hardware_id,name]
+DEBUG    app:app.py:1515 Received from 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5: setPeerStatus
+DEBUG    app:app.py:1106 Producer registered: 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5 with meta: kind=reachy_mini keys=[hardware_id,name]
+DEBUG    app:app.py:1515 Received from 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5: setPeerStatus
+INFO     app:app.py:1106 Producer registered: 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5 with meta: kind=reachy_mini keys=[hardware_id,name]
+DEBUG    app:app.py:1515 Received from 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5: setPeerStatus
+INFO     app:app.py:1149 Producer withdrew: 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5 (meta: kind=reachy_mini keys=[hardware_id,name])
+DEBUG    app:app.py:1515 Received from 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5: setPeerStatus
+INFO     app:app.py:1106 Producer registered: 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5 with meta: kind=reachy_mini keys=[hardware_id,name]
+DEBUG    app:app.py:1515 Received from 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5: setPeerStatus
+INFO     app:app.py:1106 Producer registered: 0f2ba4ce-909e-4a17-a38f-b36a4b2ec1f5 with meta: kind=reachy_mini keys=[blob,hardware_id,name]

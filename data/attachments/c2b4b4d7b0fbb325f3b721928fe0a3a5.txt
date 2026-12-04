@@ -1,0 +1,15 @@
+INFO     app:app.py:774 New peer created: aa0da52f-044c-42c9-ad1b-a435513bd5d3
+INFO     app:app.py:774 New peer created: 550a7d15-2680-4810-a3ca-697d1e055007
+INFO     app:app.py:774 New peer created: 2364e933-1932-4ed1-9435-8476254046ea
+DEBUG    app:app.py:1515 Received from aa0da52f-044c-42c9-ad1b-a435513bd5d3: setPeerStatus
+INFO     app:app.py:1106 Producer registered: aa0da52f-044c-42c9-ad1b-a435513bd5d3 with meta: kind=reachy_mini keys=[hardware_id,name,transport]
+INFO     app:app.py:1403 Session started: eddc02ba-f9ac-4056-a919-1af430b1f2ce
+WARNING  app:app.py:1313 Peer 2364e933-1932-4ed1-9435-8476254046ea tried to access producer aa0da52f-044c-42c9-ad1b-a435513bd5d3 owned by another user
+DEBUG    app:app.py:1515 Received from aa0da52f-044c-42c9-ad1b-a435513bd5d3: setPeerStatus
+INFO     app:app.py:1505 Session ended: eddc02ba-f9ac-4056-a919-1af430b1f2ce (reason='producer_withdrew')
+INFO     app:app.py:1149 Producer withdrew: aa0da52f-044c-42c9-ad1b-a435513bd5d3 (meta: kind=reachy_mini keys=[hardware_id,name,transport])
+DEBUG    app:app.py:1515 Received from aa0da52f-044c-42c9-ad1b-a435513bd5d3: setPeerStatus
+INFO     app:app.py:1106 Producer registered: aa0da52f-044c-42c9-ad1b-a435513bd5d3 with meta: kind=reachy_mini keys=[hardware_id,name,transport]
+WARNING  app:app.py:1594 Sweeping stale producer aa0da52f-044c-42c9-ad1b-a435513bd5d3 (silent for 31s)
+INFO     app:app.py:1712 Producer disconnected: aa0da52f-044c-42c9-ad1b-a435513bd5d3
+INFO     app:app.py:1714 Peer disconnected: aa0da52f-044c-42c9-ad1b-a435513bd5d3

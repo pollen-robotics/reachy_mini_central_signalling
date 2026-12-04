@@ -1,0 +1,4 @@
+WARNING  app:app.py:1086 Rejected setPeerStatus from e6399beb-cd08-41d5-8d5e-be956cb656ae: meta must be an object, got str
+WARNING  app:app.py:1086 Rejected setPeerStatus from e6399beb-cd08-41d5-8d5e-be956cb656ae: meta must be an object, got list
+WARNING  app:app.py:1086 Rejected setPeerStatus from e6399beb-cd08-41d5-8d5e-be956cb656ae: meta must be an object, got int
+WARNING  app:app.py:1086 Rejected setPeerStatus from e6399beb-cd08-41d5-8d5e-be956cb656ae: meta must be an object, got NoneType

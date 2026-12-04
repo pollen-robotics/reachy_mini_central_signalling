@@ -1,0 +1,1 @@
+WARNING  app:app.py:1594 Sweeping stale producer 986973da-71da-4e6f-8550-d74b51b823ca (silent for 31s)
